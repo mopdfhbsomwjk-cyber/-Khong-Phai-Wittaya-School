@@ -1,1 +1,0 @@
-# -Khong-Phai-Wittaya-School
